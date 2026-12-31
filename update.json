@@ -1,15 +1,22 @@
 {
-  "schemaVersion": 1,
-  "applicationId": "com.suvakovan.daymark",
-  "platform": "android",
-  "latestVersion": "2.0.0",
-  "latestVersionCode": 2,
-  "releaseDate": "2026-12-30",
-  "releaseNotes": [
-    "Turn diary pages with a swipe and bookmark favourite memories.",
-    "Choose light, dark or system appearance.",
-    "Read Daymark albums offline."
-  ],
-  "downloadPageUrl": "https://github.com/suvakovan/daymark-releases/releases/tag/v2.0.0",
-  "optionalUpdate": true
+    "schemaVersion":  1,
+    "applicationId":  "com.suvakovan.daymark",
+    "platform":  "android",
+    "latestVersion":  "2.0.2",
+    "latestVersionCode":  4,
+    "minimumSupportedVersionCode":  2,
+    "releaseDate":  "2026-12-31",
+    "releaseNotes":  [
+                         "Fixed album download failures across Android devices",
+                         "Added direct Save to Downloads folder support (Download/Daymark)",
+                         "Improved Android file picker compatibility and offline album opening",
+                         "Added automatic update checking with release date and size details",
+                         "Added improved update notifications with Remind Me Later and fallback release link",
+                         "Preserves all existing memories, photographs, seals, and settings on upgrade"
+                     ],
+    "downloadPageUrl":  "https://github.com/suvakovan/daymark-releases/releases/tag/v2.0.2",
+    "downloadUrl":  "https://github.com/suvakovan/daymark-releases/releases/download/v2.0.2/Daymark-v2.0.2-build4-release.apk",
+    "apkSizeBytes":  81161928,
+    "sha256":  "9dfce49600c97e5f3d1341f8127741dd2f04c5e2ba519b1cafa6cb77fa4edb52",
+    "optionalUpdate":  true
 }
