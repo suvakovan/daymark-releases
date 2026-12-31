@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.suvakovan.daymark",
+  "platform": "android",
+  "latestVersion": "2.0.0",
+  "latestVersionCode": 2,
+  "releaseDate": "2026-12-30",
+  "releaseNotes": [
+    "Turn diary pages with a swipe and bookmark favourite memories.",
+    "Choose light, dark or system appearance.",
+    "Read Daymark albums offline."
+  ],
+  "downloadPageUrl": "https://github.com/suvakovan/daymark-releases/releases/tag/v2.0.0",
+  "optionalUpdate": true
+}
